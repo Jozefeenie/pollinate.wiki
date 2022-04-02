@@ -7,7 +7,7 @@
 🎨 20 Different Flower Colors!  
 > A color for every build and every aesthetic!  
 
-🌺 30 Different Species of Flowers!  
+🌺 39 Different Species of Flowers!  
 > A full extension of every vanilla flower and then some!  
 
 🪑 Cool Decorations!  
